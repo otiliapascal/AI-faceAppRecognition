@@ -1,0 +1,1 @@
+java -Xmx1024m -classpath "bin;lib/*" App >log.txt 2>&1
